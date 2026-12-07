@@ -1,0 +1,20 @@
+{
+  "name": "ovs",
+  "package": "ovs",
+  "version": "1.0.0",
+  "title": "مكتبة ovs — مكتبة ovs للغة APL للغة APL",
+  "description": "مكتبة ovs للغة APL. كلمات عربية للغة APL تلف حزمة ovs.",
+  "entry": "ovs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ovs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ovs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ovs"
+}
