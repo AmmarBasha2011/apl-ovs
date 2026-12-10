@@ -3,7 +3,7 @@
  "package": "ovs",
  "version": "1.0.0",
  "title": "مكتبة ovs للغة APL",
- "description": "مكتبة ovs للغة APL. كلمات عربية للغة APL تلف حزمة ovs.",
+ "description": "إدارة مقاسم Open vSwitch بأسماء عربية: المعاملات والاستقصاء والحالات.",
  "entry": "ovs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
